@@ -5,3 +5,11 @@ numpy==2.4.6
 scikit-learn==1.6.1
 matplotlib==3.10.0
 joblib==1.6.0
+
+# FastAPI backend dependencies
+fastapi==0.168.2
+uvicorn[standard]==0.58.0
+
+# Testing dependencies
+pytest==9.2.0
+httpx==0.29.0
